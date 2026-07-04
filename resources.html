@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources | Aligned Horizon</title>
+  <meta name="description" content="Free guides, brochures, and articles from Aligned Horizon to help families and educators navigate AI safely." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Aligned Horizon home">
+        <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="18" r="9" fill="url(#sun)"/>
+          <path d="M3 27c5-3 9-3 14 0s12 3 20 0" stroke="#2E9BE0" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M3 32c5-3 9-3 14 0s12 3 20 0" stroke="#e02c2c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <defs><linearGradient id="sun" x1="11" y1="9" x2="29" y2="27" gradientUnits="userSpaceOnUse"><stop stop-color="#F5A623"/><stop offset="1" stop-color="#F5821F"/></linearGradient></defs>
+        </svg>
+        <span class="brand__name">ALIGNED&nbsp;<span>HORIZON</span></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="resources.html" class="is-active">Resources</a>
+        <a href="blog.html">Blog</a>
+        <a href="progress.html">Campaign Progress</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="contact.html" class="btn btn-primary">Get Involved <span class="arrow">→</span></a>
+        <button class="nav__toggle" id="navToggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero__bg"></div>
+    <div class="container">
+      <span class="eyebrow">Resources</span>
+      <h1>Tools for using AI wisely</h1>
+      <p>Free, plain language guides and articles for students, parents, and educators. New materials are added regularly as our research agents surface what matters most.</p>
+    </div>
+  </section>
+
+  <!-- CORE RESOURCES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Guides &amp; Brochures</span>
+        <h2>Download &amp; share</h2>
+        <p>Printable PDFs designed for the fridge door, the classroom, and parent and teacher nights.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h11l5 5v11a1 1 0 01-1 1H4a1 1 0 01-1-1V5a1 1 0 011-1z"/><path d="M14 4v5h5M8 13h8M8 17h5"/></svg></div>
+          <span class="card__tag">For Parents</span>
+          <h3>AI for Parents: 10 Things to Know</h3>
+          <p>A calm, practical primer on what your kids are actually doing with AI, and how to guide them without panic.</p>
+          <a class="card__link" href="#">Coming soon <span class="arrow">→</span></a>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l9 4-9 4-9-4 9-4z"/><path d="M21 10v6M7 12v5c0 1 2 3 5 3s5-2 5-3v-5"/></svg></div>
+          <span class="card__tag">For Teens</span>
+          <h3>A Teen's Guide to Using AI Safely</h3>
+          <p>Straight talk for students: how to get the most out of AI tools while protecting your privacy and your thinking.</p>
+          <a class="card__link" href="#">Coming soon <span class="arrow">→</span></a>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1h11"/></svg></div>
+          <span class="card__tag">Checklist</span>
+          <h3>The Safe Use Checklist</h3>
+          <p>A one page checklist families can use before trying any new AI app together. Simple, memorable, effective.</p>
+          <a class="card__link" href="#">Coming soon <span class="arrow">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG / ARTICLES -->
+  <section class="section band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">From the Blog</span>
+        <h2>Fresh thinking, every week</h2>
+        <p>Short, first person reflections drawn from the week's AI news, reviewed by a human before they're ever published.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__tag">Article</span>
+          <h3>Talking to your kids about AI</h3>
+          <p>Three conversation starters that open doors instead of shutting them down.</p>
+          <a class="card__link" href="blog.html">Read on the blog <span class="arrow">→</span></a>
+        </article>
+        <article class="card reveal">
+          <span class="card__tag">Article</span>
+          <h3>When AI gets it confidently wrong</h3>
+          <p>Why "hallucinations" happen, and a simple habit to catch them.</p>
+          <a class="card__link" href="blog.html">Read on the blog <span class="arrow">→</span></a>
+        </article>
+        <article class="card reveal">
+          <span class="card__tag">Article</span>
+          <h3>Homework, help, or cheating?</h3>
+          <p>Drawing a healthy line between using AI to learn and using it to skip learning.</p>
+          <a class="card__link" href="blog.html">Read on the blog <span class="arrow">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta reveal">
+        <h2>Want these in your school or community group?</h2>
+        <p>We're happy to share print ready materials and tailor a short talk for parents or students. Reach out, it's free.</p>
+        <div class="hero__actions"><a href="contact.html" class="btn btn-primary">Request Materials <span class="arrow">→</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="brand__name">ALIGNED&nbsp;<span>HORIZON</span></span>
+          <p>A nonprofit education campaign helping this generation use AI safely, wisely, and fearlessly.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-8h3l1-4h-4V8c0-1 .5-2 2-2h2V2h-3c-3 0-4 2-4 4v2H7v4h3v8h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="mailto:hello@alignedhorizon.org" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          </div>
+        </div>
+        <div><h4>Explore</h4><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="progress.html">Campaign Progress</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul></div>
+        <div><h4>Resources</h4><ul>
+          <li><a href="resources.html">AI for Parents</a></li>
+          <li><a href="resources.html">A Teen's Guide to AI</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="resources.html">Safe Use Checklist</a></li>
+        </ul></div>
+        <div><h4>Get Involved</h4><ul>
+          <li><a href="contact.html">Volunteer</a></li>
+          <li><a href="contact.html">Partner with us</a></li>
+          <li><a href="index.html#donate">Support the campaign</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Aligned Horizon. A nonprofit education initiative.</span>
+        <span>Empowering Tomorrow's AI Leaders</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
